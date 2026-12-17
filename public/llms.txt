@@ -1,0 +1,26 @@
+# LimaSync Solutions
+
+> Estudio de ingeniería de software en Lima, Perú. Diseñamos y desarrollamos webs corporativas en 72 horas, tiendas online e-commerce, sistemas ERP/CRM a medida y apps móviles (iOS y Android) con garantía de pago 50/50 y rendimiento PageSpeed 99/100.
+
+## Servicios y Tarifas Transparentes
+- [Webs Corporativas & Landings](https://limasync.com/#servicios): Entrega en 72 horas, Astro 5 + SSR estático, PageSpeed 99/100, dominio .com y SSL. Desde S/ 499.
+- [Tiendas Online & E-commerce](https://limasync.com/#servicios): Catálogo dinámico con variantes, control de stock en vivo, pedidos por web y WhatsApp. Desde S/ 990.
+- [Sistemas de Gestión ERP y CRM](https://limasync.com/#servicios): Control multialmacén, cotizaciones PDF en 1 clic, roles de usuario y base de datos PostgreSQL. Desde S/ 1,890.
+- [Apps Móviles (iOS y Android)](https://limasync.com/#servicios): Desarrollo nativo/híbrido en Flutter y React Native con sincronización offline, QR y GPS. A cotización.
+- [Software a Medida](https://limasync.com/#servicios): Arquitectura dedicada, microservicios, propiedad 100% del código fuente para el cliente. Presupuesto cerrado.
+
+## Páginas Principales
+- [Inicio (Español)](https://limasync.com/): Propuesta de valor, servicios, proceso, planes y contacto directo.
+- [Servicios](https://limasync.com/servicios): Detalle técnico de cada solución de software.
+- [Preguntas Frecuentes (FAQ)](https://limasync.com/faq): Respuestas sobre tiempos de entrega, garantía 50/50, soporte y tecnologías.
+- [Home (English)](https://limasync.com/en/): English version of LimaSync Solutions.
+- [Início (Português)](https://limasync.com/pt/): Versão em português.
+- [Accueil (Français)](https://limasync.com/fr/): Version française.
+- [Startseite (Deutsch)](https://limasync.com/de/): Deutsche Version.
+- [Home (Italiano)](https://limasync.com/it/): Versione italiana.
+
+## Contacto y Ubicación
+- **Ubicación:** Lima, Perú (atención remota a todo Perú y Latinoamérica)
+- **Email:** limasync0@gmail.com
+- **Web:** https://limasync.com
+- **Modelo de Pago:** 50% al inicio y 50% contra conformidad en producción

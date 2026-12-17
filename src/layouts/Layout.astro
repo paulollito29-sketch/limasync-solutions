@@ -51,7 +51,8 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site || 'https://limasync
         rel="stylesheet"
       />
     </noscript>
-    <meta name="robots" content="index, follow, noarchive, nosnippet" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonicalURL} />
@@ -66,21 +67,66 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site || 'https://limasync
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content="https://limasync.com/og-image.png" />
-    <!-- Structured Data (Schema.org) for SEO 100 -->
+    <!-- Structured Data (Schema.org) for Search & AI Discovery -->
     <script type="application/ld+json" is:inline>
       {
         "@context": "https://schema.org",
-        "@type": "ProfessionalService",
-        "name": "LimaSync Solutions",
-        "url": "https://limasync.com",
-        "logo": "https://limasync.com/favicon.svg",
-        "description": "Estudio de software en Lima, Perú. Webs corporativas, tiendas online, sistemas ERP y CRM y apps móviles a medida con entrega ágil y garantía 50/50.",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Lima",
-          "addressCountry": "PE"
-        },
-        "priceRange": "$$"
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "name": "LimaSync Solutions",
+            "url": "https://limasync.com",
+            "inLanguage": ["es", "en", "pt", "fr", "de", "it"]
+          },
+          {
+            "@type": "ProfessionalService",
+            "name": "LimaSync Solutions",
+            "url": "https://limasync.com",
+            "logo": "https://limasync.com/favicon.svg",
+            "email": "limasync0@gmail.com",
+            "description": "Estudio de software en Lima, Perú. Webs corporativas en 72 horas, tiendas online, sistemas ERP y CRM y apps móviles a medida con PageSpeed 99/100 y garantía 50/50.",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Lima",
+              "addressRegion": "Lima",
+              "addressCountry": "PE"
+            },
+            "areaServed": ["PE", "LATAM"],
+            "priceRange": "$$",
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "Servicios de Ingeniería de Software",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "name": "Webs Corporativas & Landings (Entrega 72h)",
+                  "price": "499",
+                  "priceCurrency": "PEN"
+                },
+                {
+                  "@type": "Offer",
+                  "name": "Tiendas Online & E-commerce",
+                  "price": "990",
+                  "priceCurrency": "PEN"
+                },
+                {
+                  "@type": "Offer",
+                  "name": "Sistemas de Gestión ERP y CRM",
+                  "price": "1890",
+                  "priceCurrency": "PEN"
+                },
+                {
+                  "@type": "Offer",
+                  "name": "Apps Móviles (iOS y Android)"
+                },
+                {
+                  "@type": "Offer",
+                  "name": "Software a Medida"
+                }
+              ]
+            }
+          }
+        ]
       }
     </script>
   </head>

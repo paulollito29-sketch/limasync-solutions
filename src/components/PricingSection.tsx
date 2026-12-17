@@ -213,48 +213,28 @@ function MonolithPlanCard({
   onSelect,
   onDeselect,
 }: MonolithPlanCardProps) {
-  const cardRef = useRef<HTMLDivElement>(null);
-  const [tilt, setTilt] = useState({ x: 0, y: 0 });
-
-  const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
-    if (!cardRef.current) return;
-    const rect = cardRef.current.getBoundingClientRect();
-    const x = e.clientX - rect.left;
-    const y = e.clientY - rect.top;
-    const centerX = rect.width / 2;
-    const centerY = rect.height / 2;
-
-    const rotX = -((y - centerY) / centerY) * 3;
-    const rotY = ((x - centerX) / centerX) * 3;
-    setTilt({ x: rotX, y: rotY });
-  };
-
-  const handleMouseLeave = () => {
-    setTilt({ x: 0, y: 0 });
-    onDeselect();
-  };
-
-  const hoverLift = isActive ? -6 : 0;
+  const hoverLift = isActive ? -3 : 0;
 
   return (
     <div
-      ref={cardRef}
-      onMouseMove={handleMouseMove}
       onMouseEnter={onSelect}
-      onMouseLeave={handleMouseLeave}
+      onMouseLeave={onDeselect}
       className={`monolith-standing-card ${plan.isPopular ? "is-popular-monolith" : ""} ${
         isActive ? "is-elevated" : ""
       }`}
       style={{
-        transform: `perspective(1000px) translate3d(0, calc(${scrollTranslateY}% + ${hoverLift}px), 0) rotateX(${
-          isActive ? tilt.x : 0
-        }deg) rotateY(${isActive ? tilt.y : 0}deg)`,
+        transform: `translate3d(0, calc(${scrollTranslateY}% + ${hoverLift}px), 0)`,
         opacity: scrollOpacity,
         pointerEvents,
         transition:
-          "transform 0.35s cubic-bezier(0.23, 1, 0.32, 1), box-shadow 0.35s cubic-bezier(0.23, 1, 0.32, 1), background-color 0.25s ease, opacity 0.2s ease",
+          "transform 0.28s cubic-bezier(0.23, 1, 0.32, 1), box-shadow 0.28s cubic-bezier(0.23, 1, 0.32, 1), border-color 0.2s cubic-bezier(0.23, 1, 0.32, 1), opacity 0.2s ease",
       }}
     >
+      {/* Swiss Architectural Corner Registration Marks */}
+      <span className="card-corner-crosshair top-left" aria-hidden="true">+</span>
+      <span className="card-corner-crosshair top-right" aria-hidden="true">+</span>
+      <span className="card-corner-crosshair bottom-left" aria-hidden="true">+</span>
+      <span className="card-corner-crosshair bottom-right" aria-hidden="true">+</span>
       {/* Head: Monolithic Index & Badge */}
       <div className="monolith-head">
         <span className="monolith-num">({plan.num})</span>

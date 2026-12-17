@@ -1,13 +1,10 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header';
-import MinimalHero from '../components/MinimalHero';
-import ServicesSection from '../components/ServicesSection';
-import ProcessSection from '../components/ProcessSection';
-import PricingSection from '../components/PricingSection';
-import MinimalContactCta from '../components/MinimalContactCta';
+import BentoLanding from '../components/BentoLanding';
 import FloatingWhatsApp from '../components/FloatingWhatsApp';
 import CustomCursor from '../components/CustomCursor';
+import '../styles/bento-landing.css';
 
 const EMAIL = "limasync0@gmail.com";
 ---
@@ -15,11 +12,7 @@ const EMAIL = "limasync0@gmail.com";
 <Layout lang="es">
   <Header client:load lang="es" />
   <main id="top">
-    <MinimalHero client:load lang="es" />
-    <ServicesSection client:load lang="es" />
-    <ProcessSection client:load lang="es" />
-    <PricingSection client:load lang="es" />
-    <MinimalContactCta client:load lang="es" email={EMAIL} />
+    <BentoLanding client:load email={EMAIL} />
   </main>
   <FloatingWhatsApp client:idle lang="es" />
   <CustomCursor client:load />
