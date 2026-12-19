@@ -1,6 +1,5 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import Header from '../components/Header';
 import BentoLanding from '../components/BentoLanding';
 import FloatingWhatsApp from '../components/FloatingWhatsApp';
 import CustomCursor from '../components/CustomCursor';
@@ -10,7 +9,6 @@ const EMAIL = "limasync0@gmail.com";
 ---
 
 <Layout lang="es">
-  <Header client:load lang="es" />
   <main id="top">
     <BentoLanding client:load email={EMAIL} />
   </main>
